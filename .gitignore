@@ -1,0 +1,47 @@
+# --- Security and environment ---
+.env
+.env.*
+!*.env.example
+
+# --- Python virtual environments ---
+venv/
+env/
+.venv/
+ENV/
+venv*/        # covers venv311, venv3.11, etc
+
+# --- Python cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# --- Streamlit ---
+.streamlit/
+logs/
+cache/
+.tmp/
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+
+# --- Audio files created by TTS or alerts ---
+*.mp3
+*.wav
+
+# --- IDE stuff ---
+.vscode/
+.idea/
+
+# --- Temporary files ---
+*.tmp
+*.log
+
+# --- Debug images ---
+*.png
+*.jpg
+*.jpeg
